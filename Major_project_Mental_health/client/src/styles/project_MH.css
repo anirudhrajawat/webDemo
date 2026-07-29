@@ -1,0 +1,553 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #FAF7F1;
+  color: #2E3532;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 48px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #5F7A67;
+}
+
+.logo-mark {
+  font-size: 20px;
+}
+
+.site-nav a {
+  color: #6B7370;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: bold;
+  margin-left: 32px;
+}
+
+.site-nav a:hover {
+  color: #5F7A67;
+}
+
+.hero {
+  text-align: center;
+  max-width: 640px;
+  margin: 48px auto 40px auto;
+  padding: 0 24px;
+}
+
+.eyebrow {
+  font-size: 13px;
+  text-transform: uppercase;
+  color: #5F7A67;
+  margin: 0 0 12px 0;
+}
+
+.hero h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 40px;
+  font-weight: bold;
+  margin: 0 0 12px 0;
+  color: #2E3532;
+}
+
+.hero-sub {
+  color: #6B7370;
+  font-size: 17px;
+  margin: 0;
+}
+
+.checkin-card {
+  background-color: #FFFFFF;
+  max-width: 640px;
+  margin: 0 auto 40px auto;
+  padding: 36px;
+  border-radius: 12px;
+  border: 1px solid #E4E0D8;
+}
+
+.checkin-card h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  margin: 0 0 20px 0;
+}
+
+.mood-scale {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.mood-option {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 14px 4px;
+  background-color: #E7EEE9;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.mood-option:hover {
+  background-color: #DEE9E2;
+}
+
+.mood-option.selected {
+  background-color: #7C9885;
+  border-color: #5F7A67;
+}
+
+.mood-option.selected .mood-label {
+  color: #FFFFFF;
+}
+
+.mood-emoji {
+  font-size: 24px;
+}
+
+.mood-label {
+  font-size: 12px;
+  color: #6B7370;
+  font-weight: bold;
+}
+
+.field-label {
+  display: block;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+textarea {
+  width: 100%;
+  border: 1px solid #E4E0D8;
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: #2E3532;
+  resize: vertical;
+  margin-bottom: 18px;
+}
+
+.tag-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background-color: #E7EEE9;
+  color: #5F7A67;
+  font-weight: bold;
+}
+
+.tag.selected {
+  background-color: #7C9885;
+  color: #FFFFFF;
+}
+
+.tag-add {
+  background-color: transparent;
+  border: 1px dashed #E4E0D8;
+  color: #6B7370;
+  cursor: pointer;
+}
+
+.save-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #9B8AA6;
+  color: #FFFFFF;
+  font-size: 15px;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: pointer;
+}
+
+.save-btn:hover {
+  background-color: #8A78A0;
+}
+
+.history-preview {
+  max-width: 640px;
+  margin: 0 auto 60px auto;
+  padding: 0 24px;
+}
+
+.history-preview h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.empty-state {
+  color: #6B7370;
+  font-size: 14px;
+  padding: 20px;
+  background-color: #E7EEE9;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.trend-section {
+  max-width: 640px;
+  margin: 0 auto 60px auto;
+  padding: 0 24px;
+}
+
+.trend-section h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.trend-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.trend-label {
+  width: 130px;
+  font-size: 13px;
+  color: #6B7370;
+}
+
+.trend-bar-wrap {
+  flex: 1;
+  background-color: #E7EEE9;
+  border-radius: 6px;
+  height: 14px;
+  overflow: hidden;
+}
+
+.trend-bar {
+  height: 100%;
+  background-color: #7C9885;
+}
+
+.directory-section {
+  max-width: 640px;
+  margin: 0 auto 60px auto;
+  padding: 0 24px;
+}
+
+.directory-section h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.doctor-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E4E0D8;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.doctor-card:hover {
+  border-color: #7C9885;
+  box-shadow: 0 4px 12px rgba(46, 53, 50, 0.1);
+}
+
+.doctor-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  margin: 0 0 6px 0;
+  color: #5F7A67;
+}
+
+.doctor-address {
+  font-size: 14px;
+  color: #2E3532;
+  margin: 0 0 4px 0;
+}
+
+.doctor-hours {
+  font-size: 13px;
+  color: #6B7370;
+  margin: 0;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 24px;
+  color: #6B7370;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    padding: 20px 24px;
+  }
+  .site-nav {
+    display: none;
+  }
+  .hero h1 {
+    font-size: 30px;
+  }
+  .mood-scale {
+    flex-wrap: wrap;
+  }
+  .mood-option {
+    flex: 1 1 30%;
+  }
+}
+/* ---------- Peaceful Reads (books) page additions ---------- */
+
+.book-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 16px;
+}
+
+.book-form-grid .field-full {
+  grid-column: 1 / -1;
+}
+
+.book-form-grid input[type="text"],
+.book-form-grid input[type="number"],
+.book-form-grid input[type="url"],
+.book-form-grid textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #E4E0D8;
+  border-radius: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  color: #2E3532;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.checkbox-row input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #7C9885;
+}
+
+.checkbox-row label {
+  font-size: 14px;
+  font-weight: bold;
+  color: #2E3532;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+  max-width: 900px;
+  margin: 0 auto 60px auto;
+  padding: 0 24px;
+}
+
+.book-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E4E0D8;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.book-card-image {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background-color: #E7EEE9;
+}
+
+.book-card-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.book-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  margin: 0 0 6px 0;
+  color: #2E3532;
+}
+
+.book-card-price {
+  font-size: 14px;
+  font-weight: bold;
+  color: #5F7A67;
+  margin: 0 0 8px 0;
+}
+
+.book-card-description {
+  font-size: 13px;
+  color: #6B7370;
+  margin: 0 0 14px 0;
+  flex: 1;
+}
+
+.book-read-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.book-read-row input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #7C9885;
+}
+
+.book-read-row label {
+  font-size: 13px;
+  font-weight: bold;
+  color: #6B7370;
+}
+
+.book-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background-color: #E7EEE9;
+  color: #5F7A67;
+  margin-bottom: 8px;
+}
+
+.delete-book-btn {
+  background: transparent;
+  border: 1px solid #E4E0D8;
+  color: #B05C5C;
+  border-radius: 8px;
+  padding: 8px;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.delete-book-btn:hover {
+  background-color: #FBEEEE;
+}
+
+@media (max-width: 600px) {
+  .book-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- Mental Health Articles page additions ---------- */
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+  max-width: 960px;
+  margin: 0 auto 60px auto;
+  padding: 0 24px;
+}
+
+.article-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E4E0D8;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.article-source {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #5F7A67;
+  font-weight: bold;
+  margin: 0 0 6px 0;
+}
+
+.article-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 17px;
+  margin: 0 0 10px 0;
+  color: #2E3532;
+}
+
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 12px;
+}
+
+.star {
+  font-size: 16px;
+  color: #E4E0D8;
+}
+
+.star-full {
+  color: #D9A441;
+}
+
+.star-half {
+  color: #D9A441;
+  opacity: 0.5;
+}
+
+.star-rating-number {
+  font-size: 12px;
+  color: #6B7370;
+  font-weight: bold;
+  margin-left: 6px;
+}
+
+.article-description {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #6B7370;
+  margin: 0 0 18px 0;
+  flex: 1;
+}
+
+.article-read-more {
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  width: 100%;
+}
